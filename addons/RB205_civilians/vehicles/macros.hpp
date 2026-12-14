@@ -6,6 +6,8 @@
     side = 3; \
     faction = "RB205_civ";
 
+#define CREW_DEFAULT "RB205_civ_citizen1"
+
 #define CREW_SMUGGLER "RB205_civ_smuggler1"
 
-#define CREW_DEFAULT "RB205_civ_citizen1"
+#define CREW_WORKER "RB205_civ_worker3"
